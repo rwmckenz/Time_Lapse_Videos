@@ -1,5 +1,5 @@
 # Time_Lapse_Videos
-#Creating timelapse videos in R using sequential photo series from Game Camera or other sources
+Creating timelapse videos in R using sequential photo series from Game Camera or other sources
 
 ### Author- Ryan Mckenzie
 ### Contact- ryan.mckenzie@water.ca.gov
